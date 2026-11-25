@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>预约管理 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="on" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>预约管理</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>预约管理</h2><p>全部预约单；前台可代办改约、取消与爽约标记</p></div>
+<div class="right"><button class="btn btn-primary">+ 代客预约</button></div></div>
+
+<div class="toolbar">
+  <div class="field"><label>日期</label><input class="input" type="date" value="2026-10-31" style="width:170px"></div>
+  <div class="field"><label>状态</label><select class="select w220"><option>全部状态</option><option>待服务</option><option>已完成</option><option>已取消</option><option>已爽约</option></select></div>
+  <div class="field"><label>技师</label><select class="select w220"><option>全部技师</option><option>陈墨白</option><option>林晚秋</option><option>赵九针</option></select></div>
+  <div class="field"><label>关键词</label><input class="input" placeholder="预约号 / 顾客手机" style="width:220px"></div>
+  <button class="btn btn-primary">查询</button><button class="btn">重置</button>
+</div>
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>预约号</th><th>顾客</th><th>项目</th><th>技师</th><th>预约时段</th><th>扣次</th><th>状态</th><th style="text-align:right">操作</th></tr></thead>
+<tbody>
+<tr><td class="num">AP20261031008</td><td>许云舒<br><span class="muted">138****6621</span></td><td>颈肩腰腿推拿</td><td>陈墨白</td><td>10-31 11:00</td><td>1 次</td><td><span class="tag tag-green">待服务</span></td>
+<td style="text-align:right"><button class="btn-link">核销</button><button class="btn-link">改约</button><button class="btn-link danger">取消</button></td></tr>
+<tr><td class="num">AP20261031007</td><td>沈砚青<br><span class="muted">139****3308</span></td><td>经络疏通针灸</td><td>赵九针</td><td>10-31 10:00</td><td>1 次</td><td><span class="tag tag-green">待服务</span></td>
+<td style="text-align:right"><button class="btn-link">核销</button><button class="btn-link">改约</button><button class="btn-link danger">取消</button></td></tr>
+<tr><td class="num">AP20261030021</td><td>陆知微<br><span class="muted">137****9012</span></td><td>督脉艾灸调理</td><td>林晚秋</td><td>10-30 15:30</td><td>1 次</td><td><span class="tag tag-blue">已完成</span></td>
+<td style="text-align:right"><button class="btn-link">查看记录</button></td></tr>
+<tr><td class="num">AP20261030015</td><td>许云舒<br><span class="muted">138****6621</span></td><td>拔罐祛湿</td><td>陈墨白</td><td>10-30 13:30</td><td>1 次</td><td><span class="tag tag-blue">已完成</span></td>
+<td style="text-align:right"><button class="btn-link">查看记录</button></td></tr>
+<tr><td class="num">AP20261029009</td><td>周砚白<br><span class="muted">135****7744</span></td><td>颈肩腰腿推拿</td><td>陈墨白</td><td>10-29 09:00</td><td>1 次</td><td><span class="tag tag-red">已爽约</span></td>
+<td style="text-align:right"><button class="btn-link">申诉处理</button></td></tr>
+<tr><td class="num">AP20261028004</td><td>苏念<br><span class="muted">136****2280</span></td><td>小儿推拿</td><td>苏合香</td><td>10-28 16:00</td><td>1 次</td><td><span class="tag tag-gray">已取消</span></td>
+<td style="text-align:right"><button class="btn-link">查看</button></td></tr>
+<tr><td class="num">AP20261027002</td><td>柳含烟<br><span class="muted">158****5510</span></td><td>中药热敷</td><td>林晚秋</td><td>10-27 14:30</td><td>1 次</td><td><span class="tag tag-blue">已完成</span></td>
+<td style="text-align:right"><button class="btn-link">查看记录</button></td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 47 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

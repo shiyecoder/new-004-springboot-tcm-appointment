@@ -1,0 +1,66 @@
+server:
+  port: 8083
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: tcm-therapy
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/new_004?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false&rewriteBatchedStatements=true
+    username: root
+    password: 123456
+    hikari:
+      maximum-pool-size: 12
+      minimum-idle: 2
+  # 演示环境不起 Redis 时不阻断启动，令牌黑名单自动降级为进程内存储
+  redis:
+    host: 127.0.0.1
+    port: 6384
+    timeout: 500ms
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 24MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: false
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+app:
+  jwt:
+    # 演示环境固定密钥，生产应放环境变量
+    secret: tcm-therapy-booking-course-card-system-jwt-secret-2026
+    expire-hours: 12
+  upload-dir: ./uploads
+  # 演示用固定班次，排班批量设置时按此生成半小时以上粒度的时段
+  slots:
+    - "09:00-10:00"
+    - "10:00-11:00"
+    - "11:00-12:00"
+    - "13:30-14:30"
+    - "14:30-15:30"
+    - "15:30-16:30"
+    - "16:30-17:30"
+
+logging:
+  level:
+    com.tcm: info
+    root: warn

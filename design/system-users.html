@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>用户管理 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="on" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>用户管理</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>用户管理</h2><p>统一账号表，按角色编码区分：顾客 / 技师 / 前台 / 馆长</p></div>
+<div class="right"><button class="btn btn-primary">+ 新增用户</button></div></div>
+
+<div class="toolbar">
+  <div class="field"><label>角色</label><select class="select w220"><option>全部角色</option><option>顾客</option><option>技师</option><option>前台</option><option>馆长</option></select></div>
+  <div class="field"><label>状态</label><select class="select w220"><option>全部</option><option>正常</option><option>禁用</option></select></div>
+  <div class="field"><label>关键词</label><input class="input" placeholder="账号 / 姓名 / 手机号" style="width:220px"></div>
+  <button class="btn btn-primary">查询</button>
+</div>
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>头像</th><th>账号</th><th>姓名</th><th>手机号</th><th>角色</th><th>最后登录</th><th>状态</th><th style="text-align:right">操作</th></tr></thead>
+<tbody>
+<tr><td><img class="avatar" src="assets/avatar-1.jpg"></td><td>admin</td><td>周文渊</td><td>138****0001</td><td><span class="tag tag-gold">馆长</span></td><td class="num">2026-10-31 08:52</td><td><span class="tag tag-green">正常</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">重置密码</button></td></tr>
+<tr><td><img class="avatar" src="assets/therapist-1.jpg"></td><td>chenmb</td><td>陈墨白</td><td>139****2210</td><td><span class="tag tag-green">技师</span></td><td class="num">2026-10-31 09:10</td><td><span class="tag tag-green">正常</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">重置密码</button></td></tr>
+<tr><td><img class="avatar" src="assets/therapist-2.jpg"></td><td>linwq</td><td>林晚秋</td><td>137****8842</td><td><span class="tag tag-green">技师</span></td><td class="num">2026-10-30 18:22</td><td><span class="tag tag-green">正常</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">重置密码</button></td></tr>
+<tr><td><img class="avatar" src="assets/avatar-1.jpg"></td><td>qiantai01</td><td>吴轻寒</td><td>135****6620</td><td><span class="tag tag-blue">前台</span></td><td class="num">2026-10-31 07:58</td><td><span class="tag tag-green">正常</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">重置密码</button></td></tr>
+<tr><td><img class="avatar" src="assets/avatar-1.jpg"></td><td>xuyunshu</td><td>许云舒</td><td>138****6621</td><td><span class="tag tag-gray">顾客</span></td><td class="num">2026-10-31 10:41</td><td><span class="tag tag-green">正常</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link danger">禁用</button></td></tr>
+<tr><td><img class="avatar" src="assets/avatar-1.jpg"></td><td>shenyanqing</td><td>沈砚青</td><td>139****3308</td><td><span class="tag tag-gray">顾客</span></td><td class="num">2026-10-29 20:07</td><td><span class="tag tag-gray">禁用</span></td><td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">启用</button></td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 34 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>2</button><button>3</button><button>4</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

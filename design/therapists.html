@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>技师档案 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="on" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>技师档案</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>技师档案</h2><p>资质、擅长项目、星级；离职后不可再被预约</p></div>
+<div class="right"><button class="btn btn-primary">+ 录入技师</button></div></div>
+
+<div class="toolbar">
+  <div class="field"><label>状态</label><select class="select w220"><option>全部</option><option>在职</option><option>离职</option></select></div>
+  <div class="field"><label>擅长项目</label><select class="select w220"><option>全部项目</option><option>颈肩腰腿推拿</option><option>经络疏通针灸</option><option>督脉艾灸调理</option></select></div>
+  <div class="field"><label>关键词</label><input class="input" placeholder="技师姓名" style="width:220px"></div>
+  <button class="btn btn-primary">查询</button>
+</div>
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>头像</th><th>姓名</th><th>资格证书</th><th>擅长项目</th><th>星级</th><th>本月接单</th><th>状态</th><th style="text-align:right">操作</th></tr></thead>
+<tbody>
+<tr><td><img class="avatar" style="width:38px;height:38px;border-radius:8px" src="assets/therapist-1.jpg"></td><td>陈墨白</td><td>ZY-2019-0431</td><td>颈肩腰腿推拿、拔罐祛湿</td><td><span class="tag tag-gold">4.9</span></td><td class="num">64</td><td><span class="tag tag-green">在职</span></td>
+<td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">排班</button><button class="btn-link danger">办理离职</button></td></tr>
+<tr><td><img class="avatar" style="width:38px;height:38px;border-radius:8px" src="assets/therapist-2.jpg"></td><td>林晚秋</td><td>ZY-2020-1187</td><td>督脉艾灸调理、中药热敷</td><td><span class="tag tag-gold">4.8</span></td><td class="num">58</td><td><span class="tag tag-green">在职</span></td>
+<td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">排班</button><button class="btn-link danger">办理离职</button></td></tr>
+<tr><td><img class="avatar" style="width:38px;height:38px;border-radius:8px" src="assets/therapist-3.jpg"></td><td>赵九针</td><td>ZY-2018-0092</td><td>经络疏通针灸</td><td><span class="tag tag-gold">4.6</span></td><td class="num">41</td><td><span class="tag tag-green">在职</span></td>
+<td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">排班</button><button class="btn-link danger">办理离职</button></td></tr>
+<tr><td><img class="avatar" style="width:38px;height:38px;border-radius:8px" src="assets/therapist-4.jpg"></td><td>苏合香</td><td>ZY-2021-0765</td><td>小儿推拿</td><td><span class="tag tag-gold">4.7</span></td><td class="num">33</td><td><span class="tag tag-green">在职</span></td>
+<td style="text-align:right"><button class="btn-link">编辑</button><button class="btn-link">排班</button><button class="btn-link danger">办理离职</button></td></tr>
+<tr><td><img class="avatar" style="width:38px;height:38px;border-radius:8px" src="assets/therapist-5.jpg"></td><td>何首乌</td><td>ZY-2017-0033</td><td>颈肩腰腿推拿</td><td><span class="tag tag-gray">4.4</span></td><td class="num">0</td><td><span class="tag tag-gray">离职</span></td>
+<td style="text-align:right"><button class="btn-link">查看</button></td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 5 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

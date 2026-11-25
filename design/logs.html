@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>操作日志 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="on" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>操作日志</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>操作日志</h2><p>AOP 统一记录后台写操作，便于审计与追溯</p></div>
+<div class="right"><button class="btn">导出</button></div></div>
+
+<div class="toolbar">
+  <div class="field"><label>模块</label><select class="select w220"><option>全部模块</option><option>预约管理</option><option>疗程卡</option><option>到店核销</option><option>用户管理</option></select></div>
+  <div class="field"><label>日期</label><input class="input" type="date" value="2026-10-31" style="width:170px"></div>
+  <div class="field"><label>关键词</label><input class="input" placeholder="操作人 / 请求地址" style="width:220px"></div>
+  <button class="btn btn-primary">查询</button>
+</div>
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>时间</th><th>操作人</th><th>模块</th><th>动作</th><th>请求</th><th>IP</th><th>耗时</th></tr></thead>
+<tbody>
+<tr><td class="num">2026-10-31 11:02:41</td><td>吴轻寒</td><td>到店核销</td><td>核销预约 AP20261031008</td><td class="muted">POST /api/checkin</td><td class="num">192.168.1.24</td><td class="num">38ms</td></tr>
+<tr><td class="num">2026-10-31 10:32:10</td><td>吴轻寒</td><td>到店核销</td><td>核销预约 AP20261031003</td><td class="muted">POST /api/checkin</td><td class="num">192.168.1.24</td><td class="num">41ms</td></tr>
+<tr><td class="num">2026-10-31 09:16:55</td><td>周文渊</td><td>疗程卡</td><td>审批退卡 TK202603150008</td><td class="muted">PUT /api/card/8/refund</td><td class="num">192.168.1.8</td><td class="num">56ms</td></tr>
+<tr><td class="num">2026-10-31 08:52:03</td><td>周文渊</td><td>个人中心</td><td>登录系统</td><td class="muted">POST /api/auth/login</td><td class="num">192.168.1.8</td><td class="num">112ms</td></tr>
+<tr><td class="num">2026-10-30 18:24:37</td><td>吴轻寒</td><td>预约管理</td><td>代客预约 AP20261030021</td><td class="muted">POST /api/appointment</td><td class="num">192.168.1.24</td><td class="num">64ms</td></tr>
+<tr><td class="num">2026-10-30 16:08:12</td><td>陈墨白</td><td>排班维护</td><td>提交 11-02 至 11-08 排班</td><td class="muted">POST /api/schedule/batch</td><td class="num">192.168.1.31</td><td class="num">87ms</td></tr>
+<tr><td class="num">2026-10-30 09:41:20</td><td>周文渊</td><td>用户管理</td><td>重置密码 xuyunshu</td><td class="muted">PUT /api/sys/user/password</td><td class="num">192.168.1.8</td><td class="num">73ms</td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 1,284 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>2</button><button>3</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>服务记录 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="on" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>服务记录</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>服务记录</h2><p>核销即生成；顾客评价计入技师星级</p></div>
+<div class="right"><button class="btn">导出</button></div></div>
+
+<div class="toolbar">
+  <div class="field"><label>技师</label><select class="select w220"><option>全部技师</option><option>陈墨白</option><option>林晚秋</option></select></div>
+  <div class="field"><label>评分</label><select class="select w220"><option>全部评分</option><option>5 星</option><option>4 星</option><option>3 星及以下</option></select></div>
+  <div class="field"><label>日期</label><input class="input" type="date" value="2026-10-31" style="width:170px"></div>
+  <button class="btn btn-primary">查询</button>
+</div>
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>服务时间</th><th>顾客</th><th>技师</th><th>服务内容</th><th>来源预约</th><th>评分</th><th>评价</th></tr></thead>
+<tbody>
+<tr><td class="num">2026-10-30 15:30</td><td>陆知微</td><td>林晚秋</td><td>督脉艾灸，重点关元、命门</td><td class="num">AP20261030021</td><td><span class="tag tag-gold">5 星</span></td><td>灸完小腹暖暖的，晚上睡得踏实。</td></tr>
+<tr><td class="num">2026-10-30 13:30</td><td>许云舒</td><td>陈墨白</td><td>颈肩推拿，松解斜方肌</td><td class="num">AP20261030015</td><td><span class="tag tag-gold">5 星</span></td><td>肩颈轻松很多，手法到位。</td></tr>
+<tr><td class="num">2026-10-29 16:00</td><td>顾清和</td><td>赵九针</td><td>针灸，取风池、合谷</td><td class="num">AP20261029012</td><td><span class="tag tag-green">4 星</span></td><td>偏头痛缓解，针感略强。</td></tr>
+<tr><td class="num">2026-10-28 10:00</td><td>柳含烟</td><td>林晚秋</td><td>中药热敷，腰部</td><td class="num">AP20261028007</td><td><span class="tag tag-green">4 星</span></td><td>热敷后腰部舒服，期待下次。</td></tr>
+<tr><td class="num">2026-10-27 14:30</td><td>何知节</td><td>陈墨白</td><td>拔罐，背部膀胱经</td><td class="num">AP20261027005</td><td><span class="tag tag-gray">3 星</span></td><td>罐印有点深，整体还行。</td></tr>
+<tr><td class="num">2026-10-26 11:00</td><td>苏念</td><td>苏合香</td><td>小儿推拿，清天河水</td><td class="num">AP20261026003</td><td><span class="tag tag-gold">5 星</span></td><td>孩子当晚就退烧了，很专业。</td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 268 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>2</button><button>3</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

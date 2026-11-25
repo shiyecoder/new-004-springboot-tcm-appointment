@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>经营看板 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style>.content{padding-bottom:18px}</style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="on" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>经营看板</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>经营看板</h2><p>2026 年 10 月 31 日 · 今日 18 单预约，已核销 11 单</p></div>
+<div class="right"><button class="btn">导出日报</button><button class="btn btn-primary">新建预约</button></div></div>
+
+<div class="grid g4">
+  <div class="card kpi"><div class="ico">¥</div><div><div class="v">86,420</div><div class="l">本月营收（元）</div><div class="d">↑ 12.4% 环比</div></div></div>
+  <div class="card kpi"><div class="ico">约</div><div><div class="v">312</div><div class="l">本月预约单</div><div class="d">↑ 8.1% 环比</div></div></div>
+  <div class="card kpi"><div class="ico">卡</div><div><div class="v">147</div><div class="l">在售疗程卡</div><div class="d">30 天内到期 9 张</div></div></div>
+  <div class="card kpi"><div class="ico">★</div><div><div class="v">4.72</div><div class="l">技师平均星级</div><div class="d">共 268 条评价</div></div></div>
+</div>
+
+<div class="grid g3 mt14">
+  <div class="card" style="grid-column:span 2">
+    <div class="card-h"><h3>近 7 日营收与核销</h3><span class="sub">单位：元 / 次</span>
+      <div class="right"><span class="tag tag-green">营收</span><span class="tag tag-gold">核销</span></div></div>
+    <div class="bars">
+      <div class="col"><div class="b" style="height:62%"></div><div class="b gold" style="height:34%"></div><div class="x">10-25</div></div>
+      <div class="col"><div class="b" style="height:74%"></div><div class="b gold" style="height:41%"></div><div class="x">10-26</div></div>
+      <div class="col"><div class="b" style="height:51%"></div><div class="b gold" style="height:28%"></div><div class="x">10-27</div></div>
+      <div class="col"><div class="b" style="height:88%"></div><div class="b gold" style="height:52%"></div><div class="x">10-28</div></div>
+      <div class="col"><div class="b" style="height:69%"></div><div class="b gold" style="height:38%"></div><div class="x">10-29</div></div>
+      <div class="col"><div class="b" style="height:96%"></div><div class="b gold" style="height:57%"></div><div class="x">10-30</div></div>
+      <div class="col"><div class="b" style="height:58%"></div><div class="b gold" style="height:31%"></div><div class="x">10-31</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-h"><h3>项目占比</h3></div>
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="donut"><div class="donut-c"><div><b>62%</b><small>推拿类</small></div></div></div>
+      <div class="legend">
+        <div><i style="background:var(--green-700)"></i>推拿 62%</div>
+        <div><i style="background:var(--gold-500)"></i>针灸 22%</div>
+        <div><i style="background:#cfd9d3"></i>艾灸等 16%</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid g3 mt14">
+  <div class="card">
+    <div class="card-h"><h3>技师上座率</h3><span class="sub">本周</span></div>
+    <table class="tbl"><tbody>
+      <tr><td>陈墨白</td><td class="num" style="text-align:right">92%</td></tr>
+      <tr><td>林晚秋</td><td class="num" style="text-align:right">86%</td></tr>
+      <tr><td>赵九针</td><td class="num" style="text-align:right">74%</td></tr>
+      <tr><td>苏合香</td><td class="num" style="text-align:right">63%</td></tr>
+    </tbody></table>
+  </div>
+  <div class="card">
+    <div class="card-h"><h3>今日时段占用</h3></div>
+    <div class="slots">
+      <div class="slot off">09:00<small>已过</small></div><div class="slot off">10:00<small>已约</small></div>
+      <div class="slot on">11:00<small>可约</small></div><div class="slot off">13:30<small>已约</small></div>
+      <div class="slot on">14:30<small>可约</small></div><div class="slot on">15:30<small>可约</small></div>
+    </div>
+    <div class="muted mt8">绿色为仍可预约的时段，灰色为已占用。</div>
+  </div>
+  <div class="card">
+    <div class="card-h"><h3>待办提醒</h3><span class="tag tag-red">4</span></div>
+    <table class="tbl"><tbody>
+      <tr><td>退卡申请待审批</td><td class="num" style="text-align:right"><span class="tag tag-red">2 条</span></td></tr>
+      <tr><td>30 天内到期疗程卡</td><td class="num" style="text-align:right"><span class="tag tag-gold">9 张</span></td></tr>
+      <tr><td>今日待服务预约</td><td class="num" style="text-align:right"><span class="tag tag-green">18 单</span></td></tr>
+      <tr><td>昨日爽约待处理</td><td class="num" style="text-align:right"><span class="tag tag-gray">1 单</span></td></tr>
+    </tbody></table>
+  </div>
+</div>
+</div>
+</div></div></body></html>

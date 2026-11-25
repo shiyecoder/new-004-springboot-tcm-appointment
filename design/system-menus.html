@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>菜单管理 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="on" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>菜单管理</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>菜单管理</h2><p>两级菜单；权限点用于前端按钮级控制</p></div>
+<div class="right"><button class="btn btn-primary">+ 新增菜单</button></div></div>
+
+<div class="table-wrap"><table class="tbl">
+<thead><tr><th>菜单名称</th><th>路由</th><th>权限点</th><th>排序</th><th>可见角色</th><th style="text-align:right">操作</th></tr></thead>
+<tbody>
+<tr><td>经营看板</td><td>/dashboard</td><td class="muted">dashboard:view</td><td class="num">1</td><td>馆长 / 前台</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>基础资料</td><td>—</td><td class="muted">—</td><td class="num">2</td><td>馆长</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>&nbsp;&nbsp;理疗项目</td><td>/items</td><td class="muted">item:*</td><td class="num">3</td><td>馆长</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>&nbsp;&nbsp;技师档案</td><td>/therapists</td><td class="muted">therapist:*</td><td class="num">4</td><td>馆长</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>&nbsp;&nbsp;排班维护</td><td>/schedules</td><td class="muted">schedule:*</td><td class="num">5</td><td>馆长 / 技师</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>业务办理</td><td>—</td><td class="muted">—</td><td class="num">6</td><td>馆长 / 前台 / 技师</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>&nbsp;&nbsp;到店核销</td><td>/checkin</td><td class="muted">checkin:do</td><td class="num">7</td><td>馆长 / 前台</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+<tr><td>系统设置</td><td>—</td><td class="muted">—</td><td class="num">8</td><td>馆长</td><td style="text-align:right"><button class="btn-link">编辑</button></td></tr>
+</tbody></table>
+<div class="pager"><div class="info">共 18 条 · 每页 10 条</div><button>‹</button><button class="on">1</button><button>2</button><button>›</button></div>
+</div>
+</div>
+</div></div></body></html>

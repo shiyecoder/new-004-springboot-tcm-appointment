@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>到店核销 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="on" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>到店核销</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>到店核销</h2><p>扫描或输入预约号，扣减疗程卡次数并生成服务记录</p></div></div>
+
+<div class="grid g2">
+  <div class="card">
+    <div class="card-h"><h3>扫码核销</h3><span class="sub">支持扫码枪与手输</span></div>
+    <div class="field"><input class="input" style="flex:1;height:44px;font-size:15px" value="AP20261031008" placeholder="请扫描预约二维码或输入预约号">
+      <button class="btn btn-primary" style="height:44px">核销</button></div>
+    <div class="muted mt8">同一预约只能核销一次，重复提交会被拒绝。</div>
+
+    <table class="tbl mt14">
+      <thead><tr><th>项目</th><th>内容</th></tr></thead>
+      <tbody>
+        <tr><td>预约号</td><td class="num">AP20261031008</td></tr>
+        <tr><td>顾客</td><td>许云舒 · 138****6621</td></tr>
+        <tr><td>项目 / 技师</td><td>颈肩腰腿推拿 · 陈墨白</td></tr>
+        <tr><td>预约时段</td><td>2026-10-31 11:00 - 12:00</td></tr>
+        <tr><td>使用疗程卡</td><td class="num">TK202609120031（颈肩腰腿推拿 10 次卡）</td></tr>
+        <tr><td>卡内余额</td><td><b style="color:var(--green-700);font-size:16px">6 次</b> → 本次扣 1 次后剩 <b>5 次</b></td></tr>
+        <tr><td>到期日</td><td>2027-03-12（剩余 132 天）</td></tr>
+        <tr><td>服务内容</td><td><input class="input" style="width:100%" placeholder="记录本次手法与重点部位，可不填"></td></tr>
+      </tbody>
+    </table>
+    <div class="mt14" style="display:flex;gap:10px"><button class="btn btn-primary">确认核销并扣次</button><button class="btn">标记爽约</button></div>
+  </div>
+
+  <div>
+    <div class="card">
+      <div class="card-h"><h3>今日待核销</h3><span class="tag tag-gold">7 单</span></div>
+      <table class="tbl"><tbody>
+        <tr><td>11:00</td><td>许云舒</td><td>颈肩腰腿推拿</td><td style="text-align:right"><button class="btn btn-sm btn-primary">核销</button></td></tr>
+        <tr><td>11:00</td><td>沈砚青</td><td>经络疏通针灸</td><td style="text-align:right"><button class="btn btn-sm btn-primary">核销</button></td></tr>
+        <tr><td>13:30</td><td>陆知微</td><td>督脉艾灸调理</td><td style="text-align:right"><button class="btn btn-sm btn-primary">核销</button></td></tr>
+        <tr><td>14:30</td><td>周砚白</td><td>拔罐祛湿</td><td style="text-align:right"><button class="btn btn-sm btn-primary">核销</button></td></tr>
+        <tr><td>15:30</td><td>苏念</td><td>小儿推拿</td><td style="text-align:right"><button class="btn btn-sm btn-primary">核销</button></td></tr>
+      </tbody></table>
+    </div>
+    <div class="card mt14">
+      <div class="card-h"><h3>今日核销流水</h3></div>
+      <table class="tbl"><tbody>
+        <tr><td>10:32</td><td>柳含烟 · 中药热敷</td><td class="num">扣 1 次</td></tr>
+        <tr><td>10:18</td><td>何知节 · 颈肩腰腿推拿</td><td class="num">扣 1 次</td></tr>
+        <tr><td>09:47</td><td>顾清和 · 经络疏通针灸</td><td class="num">扣 1 次</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</div>
+</div>
+</div></div></body></html>

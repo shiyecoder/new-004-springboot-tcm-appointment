@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>统计报表 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="on" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>统计报表</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>统计报表</h2><p>技师上座率、项目销量、卡到期提醒</p></div>
+<div class="right"><select class="select w220"><option>本周</option><option>本月</option><option>近 90 天</option></select><button class="btn">导出 Excel</button></div></div>
+
+<div class="grid g3">
+  <div class="card"><div class="card-h"><h3>技师上座率</h3><span class="sub">已约 / 可约</span></div>
+    <div class="bars" style="height:110px">
+      <div class="col"><div class="b" style="height:92%"></div><div class="x">陈墨白</div></div>
+      <div class="col"><div class="b" style="height:86%"></div><div class="x">林晚秋</div></div>
+      <div class="col"><div class="b" style="height:74%"></div><div class="x">赵九针</div></div>
+      <div class="col"><div class="b gold" style="height:63%"></div><div class="x">苏合香</div></div>
+    </div></div>
+  <div class="card"><div class="card-h"><h3>项目销量 TOP5</h3><span class="sub">核销次数</span></div>
+    <table class="tbl"><tbody>
+      <tr><td>颈肩腰腿推拿</td><td class="num" style="text-align:right">86</td></tr>
+      <tr><td>督脉艾灸调理</td><td class="num" style="text-align:right">71</td></tr>
+      <tr><td>经络疏通针灸</td><td class="num" style="text-align:right">54</td></tr>
+      <tr><td>拔罐祛湿</td><td class="num" style="text-align:right">43</td></tr>
+      <tr><td>小儿推拿</td><td class="num" style="text-align:right">38</td></tr>
+    </tbody></table></div>
+  <div class="card"><div class="card-h"><h3>30 天内到期</h3><span class="tag tag-gold">9 张</span></div>
+    <table class="tbl"><tbody>
+      <tr><td>陆知微</td><td class="muted">剩 1 次</td><td class="num" style="text-align:right">11-21</td></tr>
+      <tr><td>沈砚青</td><td class="muted">剩 1 次</td><td class="num" style="text-align:right">11-18</td></tr>
+      <tr><td>许云舒</td><td class="muted">剩 6 次</td><td class="num" style="text-align:right">11-12</td></tr>
+      <tr><td>何知节</td><td class="muted">剩 2 次</td><td class="num" style="text-align:right">11-05</td></tr>
+    </tbody></table>
+    <button class="btn btn-sm mt8">批量推送续卡提醒</button></div>
+</div>
+
+<div class="card mt14">
+  <div class="card-h"><h3>月度经营趋势</h3><span class="sub">营收 / 预约 / 核销</span></div>
+  <div class="bars" style="height:150px">
+    <div class="col"><div class="b" style="height:48%"></div><div class="x">5月</div></div>
+    <div class="col"><div class="b" style="height:56%"></div><div class="x">6月</div></div>
+    <div class="col"><div class="b" style="height:63%"></div><div class="x">7月</div></div>
+    <div class="col"><div class="b" style="height:71%"></div><div class="x">8月</div></div>
+    <div class="col"><div class="b" style="height:66%"></div><div class="x">9月</div></div>
+    <div class="col"><div class="b gold" style="height:82%"></div><div class="x">10月</div></div>
+  </div>
+</div>
+</div>
+</div></div></body></html>

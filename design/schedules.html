@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>排班维护 · 岐黄堂理疗馆</title>
+<link rel="stylesheet" href="assets/app.css">
+<style></style></head>
+<body><div class="admin">
+<aside class="side">
+  <div class="brand"><h1>岐黄堂 · 理疗馆</h1><small>THERAPY &amp; COURSE</small></div>
+  <div class="nav"><div class="group">总览</div><a class="" href="dashboard.html"><span class="dot"></span>经营看板</a><div class="group">基础资料</div><a class="" href="items.html"><span class="dot"></span>理疗项目</a><a class="" href="therapists.html"><span class="dot"></span>技师档案</a><a class="on" href="schedules.html"><span class="dot"></span>排班维护</a><div class="group">业务办理</div><a class="" href="appointments.html"><span class="dot"></span>预约管理</a><a class="" href="checkin.html"><span class="dot"></span>到店核销</a><a class="" href="cards.html"><span class="dot"></span>疗程卡</a><a class="" href="records.html"><span class="dot"></span>服务记录</a><div class="group">经营分析</div><a class="" href="stats.html"><span class="dot"></span>统计报表</a><a class="" href="notices.html"><span class="dot"></span>公告管理</a><div class="group">系统设置</div><a class="" href="system-users.html"><span class="dot"></span>用户管理</a><a class="" href="system-roles.html"><span class="dot"></span>角色权限</a><a class="" href="system-menus.html"><span class="dot"></span>菜单管理</a><a class="" href="logs.html"><span class="dot"></span>操作日志</a></div>
+  <div class="foot">v1.0 · 毕设演示环境</div>
+</aside>
+<div class="main">
+  <header class="top">
+    <div class="crumb">岐黄堂 / <b>排班维护</b></div>
+    <div class="spacer"></div>
+    <span class="pill">馆长</span>
+    <a class="who" href="profile.html"><img class="avatar" src="assets/avatar-1.jpg" alt="头像"><span>周文渊</span></a>
+  </header>
+  <div class="content">
+<div class="page-head"><div><h2>排班维护</h2><p>按周批量设置可约时段；单个时段可临时停用</p></div>
+<div class="right"><button class="btn">复制上周</button><button class="btn btn-primary">批量设时段</button></div></div>
+
+<div class="card">
+  <div class="card-h">
+    <h3>2026 年 10 月 26 日 — 11 月 1 日</h3>
+    <div class="right">
+      <select class="select w220"><option>陈墨白</option><option>林晚秋</option><option>赵九针</option><option>苏合香</option></select>
+      <button class="btn btn-sm">‹ 上周</button><button class="btn btn-sm">下周 ›</button>
+    </div>
+  </div>
+  <table class="tbl">
+    <thead><tr><th>时段</th><th>周一 10-26</th><th>周二 10-27</th><th>周三 10-28</th><th>周四 10-29</th><th>周五 10-30</th><th>周六 10-31</th><th>周日 11-01</th></tr></thead>
+    <tbody>
+      <tr><td>09:00-10:00</td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-gray">停用</span></td></tr>
+      <tr><td>10:00-11:00</td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-gray">停用</span></td></tr>
+      <tr><td>11:00-12:00</td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-gray">停用</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-gray">停用</span></td></tr>
+      <tr><td>13:30-14:30</td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td></tr>
+      <tr><td>14:30-15:30</td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td></tr>
+      <tr><td>15:30-16:30</td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-blue">已约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-green">可约</span></td><td><span class="tag tag-gray">停用</span></td></tr>
+    </tbody>
+  </table>
+  <div class="muted mt8">可约 = 对外开放；已约 = 被预约占用；停用 = 技师临时不可约（不影响已有预约）。</div>
+</div>
+</div>
+</div></div></body></html>

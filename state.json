@@ -1,0 +1,7 @@
+{
+  "no": "004",
+  "lane": 4,
+  "stages": { "design": "done", "build": "done", "verify": "done", "record": "done" },
+  "updated": "2026-10-31 20:00:00",
+  "note": "design/build/verify 沿用上一轮成果；record 本轮重录：修掉 loginAs 直接赋 el.value 导致前台段实际以 admin 身份浏览的缺陷（改为真实键盘输入 + 顶栏姓名断言），帧目录改为每轮独立（原 rmSync 触发批量删除保护，是上一轮僵死的原因）。成片 1920x1080/30fps/3分20秒，四角色登录均校验通过：周文渊(馆长)/吴轻寒(前台)/陈墨白(技师)/许云舒(顾客)。"
+}
